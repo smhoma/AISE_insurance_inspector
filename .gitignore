@@ -1,0 +1,10 @@
+.env
+archive/
+.agents/
+.codex/
+__pycache__/
+*.pyc
+.pytest_cache/
+storage/
+outputs/
+*.db

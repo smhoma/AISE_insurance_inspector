@@ -1,0 +1,77 @@
+{
+  "case_id": "synthetic_case_09",
+  "title": "Exaggerated total-loss front crash",
+  "expected_action": "investigate",
+  "fraud_risk_hint": 72,
+  "transcript_en": "The whole front of the car is destroyed after a major crash, and I think it is a total loss.",
+  "transcript_fa": "جلوی ماشین بعد از تصادف شدید کاملا نابود شده و فکر می کنم خودرو از بین رفته است.",
+  "images": [
+    {
+      "angle": "front",
+      "path": "synthetic_data/synthetic_case_09/images/synthetic_case_09_front.png",
+      "damage_tags": [
+        "small_front_scratch"
+      ],
+      "generation": {
+        "provider": "avalai",
+        "base_url": "https://api.avalai.ir/v1",
+        "model": "gpt-image-1-mini",
+        "size": "1024x1024",
+        "quality": "low",
+        "prompt": "Photorealistic insurance claim evidence photo of a generic modern sedan. No people, no readable license plate, no logos, no text overlay, no watermark. Natural daylight, realistic street or parking-lot background, phone camera perspective, documentary style, sharp focus, realistic materials and reflections. Camera angle: front view of the vehicle. Claim scenario: Exaggerated total-loss front crash. Visible damage requirements: only a small superficial scratch on the front bumper. The image should look like a real uploaded claim photo, not an illustration, not CGI, not a diagram."
+      }
+    },
+    {
+      "angle": "rear",
+      "path": "synthetic_data/synthetic_case_09/images/synthetic_case_09_rear.png",
+      "damage_tags": [],
+      "generation": {
+        "provider": "avalai",
+        "base_url": "https://api.avalai.ir/v1",
+        "model": "gpt-image-1-mini",
+        "size": "1024x1024",
+        "quality": "low",
+        "prompt": "Photorealistic insurance claim evidence photo of a generic modern sedan. No people, no readable license plate, no logos, no text overlay, no watermark. Natural daylight, realistic street or parking-lot background, phone camera perspective, documentary style, sharp focus, realistic materials and reflections. Camera angle: rear view of the vehicle. Claim scenario: Exaggerated total-loss front crash. Visible damage requirements: vehicle appears intact from this angle with no obvious visible body damage. The image should look like a real uploaded claim photo, not an illustration, not CGI, not a diagram."
+      }
+    },
+    {
+      "angle": "left",
+      "path": "synthetic_data/synthetic_case_09/images/synthetic_case_09_left.png",
+      "damage_tags": [],
+      "generation": {
+        "provider": "avalai",
+        "base_url": "https://api.avalai.ir/v1",
+        "model": "gpt-image-1-mini",
+        "size": "1024x1024",
+        "quality": "low",
+        "prompt": "Photorealistic insurance claim evidence photo of a generic modern sedan. No people, no readable license plate, no logos, no text overlay, no watermark. Natural daylight, realistic street or parking-lot background, phone camera perspective, documentary style, sharp focus, realistic materials and reflections. Camera angle: left view of the vehicle. Claim scenario: Exaggerated total-loss front crash. Visible damage requirements: vehicle appears intact from this angle with no obvious visible body damage. The image should look like a real uploaded claim photo, not an illustration, not CGI, not a diagram."
+      }
+    },
+    {
+      "angle": "right",
+      "path": "synthetic_data/synthetic_case_09/images/synthetic_case_09_right.png",
+      "damage_tags": [],
+      "generation": {
+        "provider": "avalai",
+        "base_url": "https://api.avalai.ir/v1",
+        "model": "gpt-image-1-mini",
+        "size": "1024x1024",
+        "quality": "low",
+        "prompt": "Photorealistic insurance claim evidence photo of a generic modern sedan. No people, no readable license plate, no logos, no text overlay, no watermark. Natural daylight, realistic street or parking-lot background, phone camera perspective, documentary style, sharp focus, realistic materials and reflections. Camera angle: right view of the vehicle. Claim scenario: Exaggerated total-loss front crash. Visible damage requirements: vehicle appears intact from this angle with no obvious visible body damage. The image should look like a real uploaded claim photo, not an illustration, not CGI, not a diagram."
+      }
+    },
+    {
+      "angle": "top",
+      "path": "synthetic_data/synthetic_case_09/images/synthetic_case_09_top.png",
+      "damage_tags": [],
+      "generation": {
+        "provider": "avalai",
+        "base_url": "https://api.avalai.ir/v1",
+        "model": "gpt-image-1-mini",
+        "size": "1024x1024",
+        "quality": "low",
+        "prompt": "Photorealistic insurance claim evidence photo of a generic modern sedan. No people, no readable license plate, no logos, no text overlay, no watermark. Natural daylight, realistic street or parking-lot background, phone camera perspective, documentary style, sharp focus, realistic materials and reflections. Camera angle: top view of the vehicle. Claim scenario: Exaggerated total-loss front crash. Visible damage requirements: vehicle appears intact from this angle with no obvious visible body damage. The image should look like a real uploaded claim photo, not an illustration, not CGI, not a diagram."
+      }
+    }
+  ]
+}

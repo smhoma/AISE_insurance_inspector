@@ -1,0 +1,78 @@
+{
+  "case_id": "synthetic_case_06",
+  "title": "Consistent minor parking scrape",
+  "expected_action": "approve",
+  "fraud_risk_hint": 12,
+  "transcript_en": "I scraped the right side against a low parking wall. The right door has light scratches.",
+  "transcript_fa": "کنار دیوار کوتاه پارکینگ کشیده شد و در سمت راست خط و خش سطحی دارد.",
+  "images": [
+    {
+      "angle": "front",
+      "path": "synthetic_data/synthetic_case_06/images/synthetic_case_06_front.png",
+      "damage_tags": [],
+      "generation": {
+        "provider": "avalai",
+        "base_url": "https://api.avalai.ir/v1",
+        "model": "gpt-image-1-mini",
+        "size": "1024x1024",
+        "quality": "low",
+        "prompt": "Photorealistic insurance claim evidence photo of a generic modern sedan. No people, no readable license plate, no logos, no text overlay, no watermark. Natural daylight, realistic street or parking-lot background, phone camera perspective, documentary style, sharp focus, realistic materials and reflections. Camera angle: front view of the vehicle. Claim scenario: Consistent minor parking scrape. Visible damage requirements: vehicle appears intact from this angle with no obvious visible body damage. The image should look like a real uploaded claim photo, not an illustration, not CGI, not a diagram."
+      }
+    },
+    {
+      "angle": "rear",
+      "path": "synthetic_data/synthetic_case_06/images/synthetic_case_06_rear.png",
+      "damage_tags": [],
+      "generation": {
+        "provider": "avalai",
+        "base_url": "https://api.avalai.ir/v1",
+        "model": "gpt-image-1-mini",
+        "size": "1024x1024",
+        "quality": "low",
+        "prompt": "Photorealistic insurance claim evidence photo of a generic modern sedan. No people, no readable license plate, no logos, no text overlay, no watermark. Natural daylight, realistic street or parking-lot background, phone camera perspective, documentary style, sharp focus, realistic materials and reflections. Camera angle: rear view of the vehicle. Claim scenario: Consistent minor parking scrape. Visible damage requirements: vehicle appears intact from this angle with no obvious visible body damage. The image should look like a real uploaded claim photo, not an illustration, not CGI, not a diagram."
+      }
+    },
+    {
+      "angle": "left",
+      "path": "synthetic_data/synthetic_case_06/images/synthetic_case_06_left.png",
+      "damage_tags": [],
+      "generation": {
+        "provider": "avalai",
+        "base_url": "https://api.avalai.ir/v1",
+        "model": "gpt-image-1-mini",
+        "size": "1024x1024",
+        "quality": "low",
+        "prompt": "Photorealistic insurance claim evidence photo of a generic modern sedan. No people, no readable license plate, no logos, no text overlay, no watermark. Natural daylight, realistic street or parking-lot background, phone camera perspective, documentary style, sharp focus, realistic materials and reflections. Camera angle: left view of the vehicle. Claim scenario: Consistent minor parking scrape. Visible damage requirements: vehicle appears intact from this angle with no obvious visible body damage. The image should look like a real uploaded claim photo, not an illustration, not CGI, not a diagram."
+      }
+    },
+    {
+      "angle": "right",
+      "path": "synthetic_data/synthetic_case_06/images/synthetic_case_06_right.png",
+      "damage_tags": [
+        "right_door_scratch",
+        "right_side_scuff"
+      ],
+      "generation": {
+        "provider": "avalai",
+        "base_url": "https://api.avalai.ir/v1",
+        "model": "gpt-image-1-mini",
+        "size": "1024x1024",
+        "quality": "low",
+        "prompt": "Photorealistic insurance claim evidence photo of a generic modern sedan. No people, no readable license plate, no logos, no text overlay, no watermark. Natural daylight, realistic street or parking-lot background, phone camera perspective, documentary style, sharp focus, realistic materials and reflections. Camera angle: right view of the vehicle. Claim scenario: Consistent minor parking scrape. Visible damage requirements: light scratches on the right door; minor scuffing on the right side. The image should look like a real uploaded claim photo, not an illustration, not CGI, not a diagram."
+      }
+    },
+    {
+      "angle": "top",
+      "path": "synthetic_data/synthetic_case_06/images/synthetic_case_06_top.png",
+      "damage_tags": [],
+      "generation": {
+        "provider": "avalai",
+        "base_url": "https://api.avalai.ir/v1",
+        "model": "gpt-image-1-mini",
+        "size": "1024x1024",
+        "quality": "low",
+        "prompt": "Photorealistic insurance claim evidence photo of a generic modern sedan. No people, no readable license plate, no logos, no text overlay, no watermark. Natural daylight, realistic street or parking-lot background, phone camera perspective, documentary style, sharp focus, realistic materials and reflections. Camera angle: top view of the vehicle. Claim scenario: Consistent minor parking scrape. Visible damage requirements: vehicle appears intact from this angle with no obvious visible body damage. The image should look like a real uploaded claim photo, not an illustration, not CGI, not a diagram."
+      }
+    }
+  ]
+}
